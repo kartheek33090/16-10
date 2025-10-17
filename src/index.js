@@ -6,10 +6,11 @@ import Navbar from "./components/Navbar";
 import Courses from "./pages/Courses";
 import Home from "./pages/Home";
 import StudentDashboard from "./pages/StudentDashboard";
+import TodoList from "./ToDoList";
 
 const root = ReactDOM.createRoot(document.getElementById("root"));
 root.render(
   <React.StrictMode>
-    <App/>
+    <TodoList/>
   </React.StrictMode>
 );
